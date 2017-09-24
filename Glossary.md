@@ -6,7 +6,7 @@ Disposition:
 
 Exit, Voice, Loyalty:
 
-Normalization:
+Manufactured Normalcy Field and Normalization:
 
 Pastoral:
 
