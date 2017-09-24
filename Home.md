@@ -1,1 +1,1 @@
-Visit the [glossary](/wiki/glossary)
+Visit the [glossary](wiki/glossary)
