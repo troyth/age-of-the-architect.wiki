@@ -1,12 +1,10 @@
-Active Form:
+### Active Form and Disposition
 
-Appreciative and Instrumental Metaphors:
+### Appreciative and Instrumental Metaphors
 
-Disposition:
+### Exit, Voice, Loyalty
 
-Exit, Voice, Loyalty:
-
-Manufactured Normalcy Field and Normalization:
+### Manufactured Normalcy Field and Normalization
 
 The Manufactured Normalcy Field is an existential condition which allows humans to perceive that their life and time moves through a relatively unchanging, continuous present. The Manufactured Normalcy Field is the condition whereby humans await the arrival of the future in perpetuity. This Normalcy Field is so called "manufactured" as it involves the institution of a set of mechanisms which mediate our experiences of new technologies, so that we encounter them and their effects within a set of familiar sensations. These mechanisms function as a safeguard against exposing people to new experiences which might be mentally and/or physically harmful. 
 
@@ -14,7 +12,4 @@ This process by which these technologies are tempered for human consumption is c
 
 While most technologies can be effectively controlled to uphold the Normalcy Field, there are inevitably instances in which it might be disrupted by unforeseen consequences. This control is typically dependent on the degree to which this new technology is autonomously operated. For instance, air travel is an example of a new technology in which its environmental conditions are highly controlled to successfully uphold the Field. The rigorous regulation of a plane’s atmosphere, from cabin pressure, to speed, to the transition from day to night, functions to distract passengers from fully comprehending such a dramatic traversal through space and time. On the other hand, new levels of food abundance, heralded by factory farming and mass importation, have contributed significantly to the global obesity problem, as the population had very little precedent for understanding the need to place parameters on food consumption to maintain good health. 
 
-Pastoral:
-
-Promethean:
-
+### Pastoral and Promethean
