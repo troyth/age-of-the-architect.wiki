@@ -45,13 +45,7 @@ Typical ward, Savannah, Georgia
 
 While both exit and voice can be used to measure a decline, voice is seen as a more constructive and exit is seen as a more destructive act. Balaji Srinivasan at Startup School presentation in 2013, has a contrary approach. In the presentation, by explaining how US and Silicon Valley shaped by both voice and exit, he tries to emphasize how exit is actually extremely necessary force. Exit actually becomes an essential right for minority which is directly related with democracy. Exit -in this case- is about the endless potential of alternatives, subsuming competition, forking, founding, emigration etc. He simply describes "Silicon Valley’s ultimate exit” as the idea of getting out of the "Paper Belt” and building opt-in society, independent from its location and running it by technology. Rather than aggressively fighting in vain, exiting peacefully with useful experiences to create the better version.
 
-                                                  
-|               |    VOICE      |     EXIT      |
-| ------------- | ------------- | ------------- |
-| Open Source | Patch | Fork |
-| Costumer | Complaint Form | Take Business Elsewhere |
-| Company | Turnaround Plan | Leave to Found Startup |
-| Country | Vote | Emigrate |
+image::http://i63.tinypic.com/f06ae9.png[table]
 
 *from the presentation Balaji Srinivasan at Startup School 2013 [https://www.youtube.com/watch?v=cOubCHLXT6A]
 
