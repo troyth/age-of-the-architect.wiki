@@ -7,7 +7,7 @@ Active forms establish a set of parameters of what the organization will be doin
 1.	Multiplier
 The example she uses to describe this is the mass production of suburban houses, especially the US suburb of Levittown. The active form in this case works through the repetition of a population of houses as an assembly line which has the potential to recondition or crack the suburban software.
 
-http://files.archinect.com/uploads/ai/aiu_easterling05.jpg
+
 
 Levittown,PA
 
@@ -19,6 +19,7 @@ The switch is based on the multiplier active form, but what distinguishes the sw
 Topologies can be considered as assemblies of multipliers and switches. They are based on the logic that just as an electronic network is wired to support specific activities, so can space be “wired” to encourage some activities and routines over others. 
 Topologies are markers of political disposition insofar they highlight the ways in which authorities circulate or concentrate information.
  
+
 Paul Baran’s network types (1962)
 
 
@@ -26,6 +27,7 @@ Paul Baran’s network types (1962)
 4.	Interplay/ governor
 Easterling gives an example of the city of Savannah, Georgia that was planned to control real estate speculation. The town would grow by wards, each of which was to contain a ratio of lots to green open space. This establishes the terms of an interplay between spatial variables, creating a sophisticated software that regulates an urban disposition.
   
+
 Typical ward, Savannah, Georgia
 
 
