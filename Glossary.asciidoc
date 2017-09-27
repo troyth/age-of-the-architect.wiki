@@ -5,17 +5,20 @@ She defines active forms as the markers of disposition, and disposition is the c
 
 Active forms establish a set of parameters of what the organization will be doing over time. She elaborates by dividing active forms into 4 types:
 
-- Multiplier
+- Multiplier:
+
 The example she uses to describe this is the mass production of suburban houses, especially the US suburb of Levittown. The active form in this case works through the repetition of a population of houses as an assembly line which has the potential to recondition or crack the suburban software.
 
 image::https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/LevittownPA.jpg/220px-LevittownPA.jpg[Levittown,PA]
 Levittown, PA
 
-- Switch /remote
+- Switch /remote:
+
 The switch is based on the multiplier active form, but what distinguishes the switch is the ability to tune the active form. An interchange in a highway or a dam in a hydrological network are all switches that like a valve, they may suppress or redirect. This could result in many potential scenarios that generate or “activate” effects later on.
 
 
-- Wiring/ topology
+- Wiring/ topology:
+
 Topologies can be considered as assemblies of multipliers and switches. They are based on the logic that just as an electronic network is wired to support specific activities, so can space be “wired” to encourage some activities and routines over others. 
 Topologies are markers of political disposition insofar they highlight the ways in which authorities circulate or concentrate information.
  
@@ -24,11 +27,14 @@ Paul Baran’s network types (1962)
 
 
 
-- Interplay/ governor
+- Interplay/ governor:
+
 Easterling gives an example of the city of Savannah, Georgia that was planned to control real estate speculation. The town would grow by wards, each of which was to contain a ratio of lots to green open space. This establishes the terms of an interplay between spatial variables, creating a sophisticated software that regulates an urban disposition.
   
 image::http://files.archinect.com/uploads/ai/aiu_easterling05.jpg[Typical Ward, Savannah, Georgia]
 Typical ward, Savannah, Georgia
+
+
 
 
 ### Appreciative and Instrumental Metaphors
