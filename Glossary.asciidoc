@@ -48,10 +48,10 @@ While both exit and voice can be used to measure a decline, voice is seen as a m
                                                   
 |               |    VOICE      |     EXIT      |
 | ------------- | ------------- | ------------- |
-|  Open Source  |    Patch      |     Fork      |
-|    Costumer   | Complaint Form| Take Business Elsewhere|
-|    Company    |Turnaround Plan|Leave to Found Startup|
-|    Country    |     Vote      |   Emigrate    |
+| Open Source | Patch | Fork |
+| Costumer | Complaint Form | Take Business Elsewhere |
+| Company | Turnaround Plan | Leave to Found Startup |
+| Country | Vote | Emigrate |
 
 *from the presentation Balaji Srinivasan at Startup School 2013 [https://www.youtube.com/watch?v=cOubCHLXT6A]
 
