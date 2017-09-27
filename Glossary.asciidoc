@@ -41,6 +41,19 @@ Typical ward, Savannah, Georgia
 
 ### Exit, Voice, Loyalty
 
+"Exit, Voice and Loyalty" is a fundamental concept in political science where the terms are actually first used in a treatise written by Amber O. Hirschman in 1970. Hirschman dictates a basic distinction between alternative approaches of reacting to a deterioration or dissatisfaction in a company. Members of any form of human grouping can either “voice" their opinion to change the system from within or , “exit”, quit the system to create a new one or join a competitor. Loyalty -in this case- is seen in the function of retarding exit and not voicing the opinion. This theory can be applied to membership organizations, emigration, employment relations, political situations and special problems. For example, the citizens of a country faced with increasing political repression can respond in three ways: protest in order to change the situation or emigrate to a better condition or stay under the repression as an act of patriotism.
+
+While both exit and voice can be used to measure a decline, voice is seen as a more constructive and exit is seen as a more destructive act. Balaji Srinivasan at Startup School presentation in 2013, has a contrary approach. In the presentation, by explaining how US and Silicon Valley shaped by both voice and exit, he tries to emphasize how exit is actually extremely necessary force. Exit actually becomes an essential right for minority which is directly related with democracy. Exit -in this case- is about the endless potential of alternatives, subsuming competition, forking, founding, emigration etc. He simply describes "Silicon Valley’s ultimate exit” as the idea of getting out of the "Paper Belt” and building opt-in society, independent from its location and running it by technology. Rather than aggressively fighting in vain, exiting peacefully with useful experiences to create the better version.
+
+|               |    VOICE      |     EXIT      |
+| ------------- | ------------- | ------------- |
+|  Open Source  |    Patch      |     Fork      |
+|    Costumer   | Complaint Form| Take Business Elsewhere|
+|    Company    |Turnaround Plan|Leave to Found Startup|
+|    Country    |     Vote      |   Emigrate    |
+
+*from the presentation Balaji Srinivasan at Startup School 2013 [https://www.youtube.com/watch?v=cOubCHLXT6A]
+
 ### Manufactured Normalcy Field and Normalization
 
 The Manufactured Normalcy Field describes an existential condition coined by technology writer and consultant Venkatesh Rao. According to Rao's introduction of the concept in his essay [Welcome to the Future Nauseous](https://www.ribbonfarm.com/2012/05/09/welcome-to-the-future-nauseous/) the Manufactured Normalcy Field allows humans to perceive that their life and time moves through a relatively unchanging, continuous present. The Manufactured Normalcy Field is the condition whereby humans await the arrival of the future in perpetuity. This Normalcy Field is so called "manufactured" as it involves the institution of a set of mechanisms which mediate our experiences of new technologies, so that we encounter them and their effects within a set of familiar sensations. These mechanisms function as a safeguard against exposing people to new experiences which might be mentally and/or physically harmful. 
